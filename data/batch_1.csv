@@ -1,0 +1,4 @@
+event_id,order_id,sequence,order_date,amount,status
+E1,O1,1,2026-01-01,100.00,paid
+E2,O2,1,2026-01-01,200.00,paid
+E3,O3,1,2026-01-02,50.00,paid
